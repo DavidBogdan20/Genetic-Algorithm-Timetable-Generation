@@ -1,0 +1,51 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# Compiled binaries
+*.exe
+*.dll
+*.lib
+*.so
+*.dylib
+*.o
+*.obj
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+ipch/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Debug files
+*.pdb
+*.ilk
+*.idb
+
+# Test and output files
+output.txt
+*.log
+
+# OS generated
+.DS_Store
+Thumbs.db
+desktop.ini

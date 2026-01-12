@@ -1,0 +1,9 @@
+﻿MSBuild version 17.14.23+b0019275e for .NET Framework
+
+  Timetable.cpp
+  timetable_mpi.vcxproj -> D:\PPD\Project\build\Release\timetable_mpi.exe
+  Timetable.cpp
+  timetable_sequential.vcxproj -> D:\PPD\Project\build\Release\timetable_sequential.exe
+  Timetable.cpp
+  timetable_threaded.vcxproj -> D:\PPD\Project\build\Release\timetable_threaded.exe
+  Building Custom Rule D:/PPD/Project/CMakeLists.txt
